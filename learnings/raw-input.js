@@ -15,6 +15,8 @@ process.stdin.on("data", function (input) {
     }
 
     const seq = input.toJSON().data;
+    console.log(seq);
+
     if (seq[0] === 27 && seq[1] === 91) {
         const result =
             arrows[seq[2]] === undefined

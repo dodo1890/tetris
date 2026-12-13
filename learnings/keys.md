@@ -13,6 +13,10 @@ this also to turn off raw mode.
 if you exist without turning it off.otherwise terminal might behave unexpectedly.
 One important detail: raw mode changes terminal input settings, not the terminal's power or state permanently. Restoring it is good cleanup.
 
+### process.stdin.setRawMode(true);
+
+it will changes how an interactive terminal handles inputs
+
 ### process.exit();
 
 - it is to stop the prosses.
